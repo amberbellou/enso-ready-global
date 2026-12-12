@@ -1,12 +1,12 @@
 {
  "source": "NOAA Climate Prediction Center, ENSO Diagnostic Discussion",
  "source_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
- "issued": "12 November 2026",
+ "issued": "10 December 2026",
  "status": "El Niño Advisory",
  "phase": "el_nino",
  "level": "advisory",
  "expected_strength": "strong",
- "headline_probability_pct": 79,
- "synopsis": "El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining greater than a 79% chance).",
- "fetched_at": "2026-12-04T16:07:59.112Z"
+ "headline_probability_pct": 81,
+ "synopsis": "A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
+ "fetched_at": "2026-12-12T00:39:05.060Z"
 }
